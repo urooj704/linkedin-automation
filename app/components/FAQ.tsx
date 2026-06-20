@@ -5,20 +5,20 @@ import SectionHeader from "./SectionHeader";
 
 const FAQS = [
   {
-    q: "Is using Flux safe for my LinkedIn account?",
-    a: "Yes. Flux uses LinkedIn's official API and OAuth — we never automate browser actions, scrape, or use your password. You're always within LinkedIn's terms of service, and you can revoke access at any time from your account settings.",
+    q: "Is using Pulse safe for my LinkedIn account?",
+    a: "Yes. Pulse uses LinkedIn's official API and OAuth — we never automate browser actions, scrape, or use your password. You're always within LinkedIn's terms of service, and you can revoke access at any time from your account settings.",
   },
   {
     q: "Will my posts actually sound like me?",
-    a: "That's the whole point. Flux trains a private voice profile from 3 of your past posts. Most users can't tell the difference, and our average voice-match score is 94%. You can also tweak your tone, intensity, and formality at any time — or hand-edit before publishing.",
+    a: "That's the whole point. Pulse trains a private voice profile from 3 of your past posts. Most users can't tell the difference, and our average voice-match score is 94%. You can also tweak your tone, intensity, and formality at any time — or hand-edit before publishing.",
   },
   {
-    q: "Do I have to publish what Flux writes?",
-    a: "Never. Flux defaults to 'review mode' — you approve every draft before it goes live. If you trust it enough, you can flip on full autopilot for any posting slot. You're always in control.",
+    q: "Do I have to publish what Pulse writes?",
+    a: "Never. Pulse defaults to 'review mode' — you approve every draft before it goes live. If you trust it enough, you can flip on full autopilot for any posting slot. You're always in control.",
   },
   {
     q: "What if I don't have content ideas?",
-    a: "Flux has you covered. Tell us your topics and goals once, and our research engine will surface fresh angles, news, and trends every week. You can also drop a transcript, voice note, or rough sentence — we'll turn it into a polished post.",
+    a: "Pulse has you covered. Tell us your topics and goals once, and our research engine will surface fresh angles, news, and trends every week. You can also drop a transcript, voice note, or rough sentence — we'll turn it into a polished post.",
   },
   {
     q: "Can I cancel anytime?",
@@ -29,8 +29,8 @@ const FAQS = [
     a: "Yes — on the Team plan. You can manage up to 5 LinkedIn accounts from a single workspace, with per-person voice profiles, approval workflows, and brand guardrails. Need more? Reach out for an Enterprise plan.",
   },
   {
-    q: "Will Flux spam my network?",
-    a: "Flux posts at most 1×/day per account, only at your chosen schedule, and never repeats content. We'd rather you grow slowly with great posts than burn your audience with mass output.",
+    q: "Will Pulse spam my network?",
+    a: "Pulse posts at most 1×/day per account, only at your chosen schedule, and never repeats content. We'd rather you grow slowly with great posts than burn your audience with mass output.",
   },
   {
     q: "How is my data handled?",
@@ -55,11 +55,11 @@ export default function FAQ() {
                   <span className="gradient-text">We&apos;ve got answers.</span>
                 </>
               }
-              description="Still curious about something? Email us at hello@flux.ai and we'll get back to you within a few hours."
+              description="Still curious about something? Email us at hello@pulse.ai and we'll get back to you within a few hours."
             />
 
             <a
-              href="mailto:hello@flux.ai"
+              href="mailto:hello@pulse.ai"
               className="mt-6 inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-white/10"
             >
               <svg

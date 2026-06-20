@@ -22,7 +22,7 @@ const FEATURES = [
   {
     title: "An always-full content calendar",
     description:
-      "Tell Flux your topics and goals. Wake up to a full week of drafts, scheduled at the exact moments your audience is online.",
+      "Tell Pulse your topics and goals. Wake up to a full week of drafts, scheduled at the exact moments your audience is online.",
     badge: "Calendar",
     accent: "from-amber-500/30 to-rose-400/20",
     icon: (
@@ -69,7 +69,7 @@ const FEATURES = [
   {
     title: "One-click publishing on autopilot",
     description:
-      "Connect LinkedIn once. Approve drafts in seconds — or set Flux to fully autonomous mode and let it publish for you.",
+      "Connect LinkedIn once. Approve drafts in seconds — or set Pulse to fully autonomous mode and let it publish for you.",
     badge: "Automation",
     accent: "from-emerald-400/30 to-teal-500/20",
     icon: (
@@ -94,7 +94,7 @@ const FEATURES = [
   {
     title: "Real analytics, not vanity metrics",
     description:
-      "See what's actually growing your audience. Flux tracks profile visits, follower quality, and inbound DMs — not just likes.",
+      "See what's actually growing your audience. Pulse tracks profile visits, follower quality, and inbound DMs — not just likes.",
     badge: "Analytics",
     accent: "from-rose-400/30 to-pink-500/20",
     icon: (
@@ -111,7 +111,7 @@ const FEATURES = [
   {
     title: "Smart inbox &amp; comment co-pilot",
     description:
-      "Flux drafts thoughtful replies for every comment and DM in your voice. You hit send. Conversations turn into customers.",
+      "Pulse drafts thoughtful replies for every comment and DM in your voice. You hit send. Conversations turn into customers.",
     badge: "Co-pilot",
     accent: "from-teal-400/30 to-emerald-500/20",
     icon: (
@@ -143,7 +143,7 @@ export default function Features() {
               <span className="gradient-text">Compressed into one app.</span>
             </>
           }
-          description="From the first idea to the last engagement metric, Flux handles the entire LinkedIn growth loop — so you can focus on the work that actually matters."
+          description="From the first idea to the last engagement metric, Pulse handles the entire LinkedIn growth loop — so you can focus on the work that actually matters."
         />
 
         <div className="mt-16 grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">

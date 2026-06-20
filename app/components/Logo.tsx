@@ -11,20 +11,20 @@ export default function Logo({ className = "", showWordmark = true }: LogoProps)
         <div className="absolute inset-[1.5px] rounded-[10px] bg-gradient-to-br from-slate-950 to-slate-900 flex items-center justify-center">
           <svg viewBox="0 0 24 24" fill="none" className="h-5 w-5" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
             <defs>
-              <linearGradient id="flux-grad" x1="0" y1="0" x2="24" y2="24">
+              <linearGradient id="pulse-grad" x1="0" y1="0" x2="24" y2="24">
                 <stop offset="0%" stopColor="#34d399" />
                 <stop offset="55%" stopColor="#fbbf24" />
                 <stop offset="100%" stopColor="#fb7185" />
               </linearGradient>
             </defs>
-            <path d="M5 12c0-3 2.5-5 5-5s5 2 5 5-2.5 5-5 5" stroke="url(#flux-grad)" strokeWidth="2" strokeLinecap="round" fill="none"/>
-            <path d="M19 12c0 3-2.5 5-5 5s-5-2-5-5 2.5-5 5-5" stroke="url(#flux-grad)" strokeWidth="2" strokeLinecap="round" fill="none"/>
+            <path d="M5 12c0-3 2.5-5 5-5s5 2 5 5-2.5 5-5 5" stroke="url(#pulse-grad)" strokeWidth="2" strokeLinecap="round" fill="none"/>
+            <path d="M19 12c0 3-2.5 5-5 5s-5-2-5-5 2.5-5 5-5" stroke="url(#pulse-grad)" strokeWidth="2" strokeLinecap="round" fill="none"/>
           </svg>
         </div>
       </div>
       {showWordmark && (
         <span className="text-lg font-semibold tracking-tight text-white">
-          Flux
+          Pulse
           <span className="ml-0.5 text-emerald-400">.</span>
         </span>
       )}

@@ -8,7 +8,7 @@ const COMPANIES = [
   "Ramp",
   "Anthropic",
   "Supabase",
-  "Flux Labs",
+  "Pulse Labs",
 ];
 
 export default function LogoCloud() {

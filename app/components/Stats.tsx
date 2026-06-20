@@ -12,7 +12,7 @@ const STATS = [
   {
     value: "1.8M+",
     label: "Posts published",
-    sub: "Through Flux over the last 12 months",
+    sub: "Through Pulse over the last 12 months",
   },
   {
     value: "8.2×",

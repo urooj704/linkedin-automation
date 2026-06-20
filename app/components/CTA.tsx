@@ -29,7 +29,7 @@ export default function CTA() {
             </h2>
 
             <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-slate-200 sm:text-lg">
-              Connect your LinkedIn in 60 seconds. Let Flux handle the writing,
+              Connect your LinkedIn in 60 seconds. Let Pulse handle the writing,
               scheduling, and insights so you can focus on the work that actually
               moves the needle.
             </p>

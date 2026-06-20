@@ -6,7 +6,7 @@ import { getLinkedinConnection } from "@/lib/linkedin-connection";
 import ConnectionsPanel from "./connections-panel";
 
 export const metadata = {
-  title: "Connections — Flux",
+  title: "Connections — Pulse",
 };
 
 type Search = Promise<Record<string, string | string[] | undefined>>;
@@ -42,10 +42,10 @@ export default async function ConnectionsPage({
           Settings · Connections
         </p>
         <h1 className="mt-1 text-3xl font-semibold tracking-tight text-white sm:text-[2.5rem]">
-          Link the accounts Flux posts to.
+          Link the accounts Pulse posts to.
         </h1>
         <p className="mt-2 max-w-2xl text-sm text-zinc-400">
-          Connect a LinkedIn account so Flux can publish drafts on your behalf. We
+          Connect a LinkedIn account so Pulse can publish drafts on your behalf. We
           only request the scopes needed to read your basic profile and post on your
           feed.
         </p>

@@ -1,6 +1,6 @@
 # Product Requirements Document — Front-End Test Priorities
 
-**Product:** Flux  
+**Product:** Pulse  
 **Document type:** QA / front-end test charter  
 **Scope:** Browser-based validation of the Next.js App Router UI (excluding backend-only scheduler execution unless surfaced in UI).  
 **Revision:** 2026-05-09  

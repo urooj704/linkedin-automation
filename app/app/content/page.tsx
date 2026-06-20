@@ -9,7 +9,7 @@ import ContentBoard from "./content-board";
 import { pickTopics } from "./sample-topics";
 
 export const metadata = {
-  title: "Content suggestions — Flux",
+  title: "Content suggestions — Pulse",
 };
 
 export default async function ContentSuggestionsPage() {

@@ -92,7 +92,7 @@ const STEPS = [
     number: "03",
     title: "Set your topics &amp; goals",
     description:
-      "Tell Flux what you want to be known for. Pick a posting cadence. We handle topic research and angle generation for you.",
+      "Tell Pulse what you want to be known for. Pick a posting cadence. We handle topic research and angle generation for you.",
     visual: (
       <div className="space-y-2.5">
         <div className="flex flex-wrap gap-1.5">
@@ -140,7 +140,7 @@ const STEPS = [
     number: "04",
     title: "Approve, schedule, repeat",
     description:
-      "Review tomorrow's post in seconds. Tweak with one click — or flip on full autopilot and let Flux publish for you.",
+      "Review tomorrow's post in seconds. Tweak with one click — or flip on full autopilot and let Pulse publish for you.",
     visual: (
       <div className="space-y-2.5">
         {[
@@ -199,7 +199,7 @@ export default function HowItWorks() {
               <span className="gradient-text">growing audience</span> in 4 steps.
             </>
           }
-          description="Set up takes about 6 minutes. After that, Flux runs in the background and you wake up to drafts, scheduled posts, and engagement reports."
+          description="Set up takes about 6 minutes. After that, Pulse runs in the background and you wake up to drafts, scheduled posts, and engagement reports."
         />
 
         <div className="mt-20 grid grid-cols-1 gap-6 lg:grid-cols-2">

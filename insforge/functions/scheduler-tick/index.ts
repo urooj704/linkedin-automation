@@ -1,4 +1,4 @@
-// Flux — scheduler-tick edge function.
+// Pulse — scheduler-tick edge function.
 //
 // Triggered every minute by an InsForge schedule. It:
 //   1. Verifies a shared SCHEDULER_SECRET so only the cron can call it.

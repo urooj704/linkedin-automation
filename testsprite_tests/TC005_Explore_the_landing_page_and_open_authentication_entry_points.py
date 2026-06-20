@@ -36,7 +36,7 @@ async def run_test():
         await elem.click()
         
         # -> Dismiss the cookie banner (Allow all) so the page is fully interactive, then scroll the landing page and click an in-page navigation link to jump within the page, then click the 'Sign in' call-to-action.
-        # link "Flux
+        # link "Pulse
 ."
         elem = page.locator("xpath=/html/body/div[3]/header/div/div/a").nth(0)
         await elem.wait_for(state="visible", timeout=10000)

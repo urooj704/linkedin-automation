@@ -49,7 +49,7 @@ export default function PreferencesForm({ initial }: PreferencesFormProps) {
         <CardHeader
           eyebrow="01"
           title="What do you write about?"
-          description="Describe your area of expertise and the kind of posts you want to publish. Flux uses this to draft topics that sound like you."
+          description="Describe your area of expertise and the kind of posts you want to publish. Pulse uses this to draft topics that sound like you."
         />
 
         <label htmlFor="description" className="text-sm font-medium text-zinc-200">

@@ -15,7 +15,7 @@ import QueueBoard from "./_components/queue-board";
 import ScheduleConfigForm from "./_components/schedule-config-form";
 
 export const metadata = {
-  title: "Schedule — Flux",
+  title: "Schedule — Pulse",
 };
 
 export default async function SchedulePage() {
@@ -58,7 +58,7 @@ export default async function SchedulePage() {
             </h1>
             <p className="mt-2 max-w-2xl text-sm text-zinc-400">
               Compose a post (or have GPT-5.4 draft one), drop it in the queue,
-              and Flux will publish it to LinkedIn at the next configured slot.
+              and Pulse will publish it to LinkedIn at the next configured slot.
             </p>
           </div>
 

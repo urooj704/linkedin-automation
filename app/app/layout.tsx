@@ -5,7 +5,7 @@ import { getCurrentUser } from "@/lib/auth";
 import AppShell from "./_components/AppShell";
 
 export const metadata = {
-  title: "Flux — Dashboard",
+  title: "Pulse — Dashboard",
 };
 
 export default async function ProtectedAppLayout({

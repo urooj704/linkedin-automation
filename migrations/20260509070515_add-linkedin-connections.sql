@@ -1,4 +1,4 @@
--- LinkedIn account connections (one row per Flux user that has linked LinkedIn).
+-- LinkedIn account connections (one row per Pulse user that has linked LinkedIn).
 -- Tokens are stored at rest in Postgres and protected by row-level security so
 -- only the owning user can read or modify their own connection. The InsForge
 -- CLI automatically adds a `project_admin_policy` for new tables, so we only

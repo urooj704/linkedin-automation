@@ -98,7 +98,7 @@ export default function Footer() {
           <div>
             <Logo />
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-slate-400">
-              Flux is the AI co-pilot that grows your LinkedIn audience for you
+              Pulse is the AI co-pilot that grows your LinkedIn audience for you
               — writing, scheduling, and engaging on autopilot in your authentic
               voice.
             </p>
@@ -165,7 +165,7 @@ export default function Footer() {
             <span>GDPR-ready</span>
           </div>
           <p>
-            © {new Date().getFullYear()} Flux Labs, Inc. All rights reserved.
+            © {new Date().getFullYear()} Pulse Labs, Inc. All rights reserved.
             Made with ♥ for builders.
           </p>
         </div>
@@ -175,7 +175,7 @@ export default function Footer() {
           className="relative mt-10 select-none overflow-hidden"
         >
           <h2 className="bg-gradient-to-b from-white/[0.06] to-transparent bg-clip-text text-center text-[18vw] font-bold leading-none tracking-tighter text-transparent">
-            Flux.
+            Pulse.
           </h2>
         </div>
       </div>

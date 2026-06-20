@@ -6,7 +6,7 @@ import { getCreatorProfile } from "@/lib/creator-profile";
 import PreferencesForm from "./preferences-form";
 
 export const metadata = {
-  title: "Preferences — Flux",
+  title: "Preferences — Pulse",
 };
 
 export default async function PreferencesPage() {
@@ -24,7 +24,7 @@ export default async function PreferencesPage() {
           Settings · Preferences
         </p>
         <h1 className="mt-1 text-3xl font-semibold tracking-tight text-white sm:text-[2.5rem]">
-          Tell Flux what you want to be known for.
+          Tell Pulse what you want to be known for.
         </h1>
         <p className="mt-2 max-w-2xl text-sm text-zinc-400">
           The more we know about your expertise, audience, and voice, the better the

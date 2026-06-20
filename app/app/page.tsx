@@ -31,7 +31,7 @@ export default async function AppDashboardPage() {
     {
       label: "Posts published",
       value: "0",
-      trend: linkedinConnected ? "Drafts published from Flux will count here" : "Connect LinkedIn to start",
+      trend: linkedinConnected ? "Drafts published from Pulse will count here" : "Connect LinkedIn to start",
     },
     {
       label: "Scheduled posts",
@@ -50,7 +50,7 @@ export default async function AppDashboardPage() {
       title: "Connect your LinkedIn",
       description: linkedinConnected
         ? `Linked as ${linkedinConnection?.linkedin_name ?? linkedinConnection?.linkedin_email ?? "your LinkedIn account"}.`
-        : "Link your profile so Flux can publish on your behalf and learn your voice.",
+        : "Link your profile so Pulse can publish on your behalf and learn your voice.",
       cta: "Connect",
       href: "/api/linkedin/connect",
       done: linkedinConnected,
@@ -80,7 +80,7 @@ export default async function AppDashboardPage() {
       description:
         queuedCount > 0
           ? `${queuedCount} ${queuedCount === 1 ? "post is" : "posts are"} waiting to publish.`
-          : "Compose a post (or have AI draft one) and let Flux publish it on schedule.",
+          : "Compose a post (or have AI draft one) and let Pulse publish it on schedule.",
       cta: queuedCount > 0 ? "Open schedule" : "Open schedule",
       href: "/app/schedule",
       done: queuedCount > 0,
@@ -112,7 +112,7 @@ export default async function AppDashboardPage() {
           </Link>
         </div>
         <p className="mt-2 max-w-2xl text-sm text-zinc-400">
-          You&apos;re signed in to Flux. This is your control room — set up your
+          You&apos;re signed in to Pulse. This is your control room — set up your
           LinkedIn engine, monitor what&apos;s shipping, and double down on what works.
         </p>
       </section>
@@ -144,7 +144,7 @@ export default async function AppDashboardPage() {
                 Smarter drafts
               </div>
               <h2 id="onboarding-heading" className="mt-2 text-xl font-semibold text-white">
-                Tell Flux what you want to write about
+                Tell Pulse what you want to write about
               </h2>
               <p className="mt-1.5 max-w-xl text-sm text-zinc-300">
                 Add a short description and a few categories. Every topic suggestion

@@ -8,7 +8,7 @@ type SignInPageProps = {
 };
 
 export const metadata = {
-  title: "Sign in — Flux",
+  title: "Sign in — Pulse",
 };
 
 export default async function SignInPage({ searchParams }: SignInPageProps) {
@@ -35,7 +35,7 @@ export default async function SignInPage({ searchParams }: SignInPageProps) {
       <SignInForm next={next} initialError={params.error} />
 
       <p className="mt-6 text-center text-sm text-slate-400">
-        New to Flux?{" "}
+        New to Pulse?{" "}
         <Link
           href={{ pathname: "/sign-up", query: next ? { next } : undefined }}
           className="font-medium text-teal-300 hover:text-teal-200"

@@ -3,7 +3,7 @@ import SectionHeader from "./SectionHeader";
 const FEATURED_TESTIMONIALS = [
   {
     quote:
-      "I used to dread Sunday nights — that's when I'd panic-write the week's content. Flux handed me back 4 hours a week and tripled my inbound DMs in 60 days. It's the highest-ROI tool I've ever paid for.",
+      "I used to dread Sunday nights — that's when I'd panic-write the week's content. Pulse handed me back 4 hours a week and tripled my inbound DMs in 60 days. It's the highest-ROI tool I've ever paid for.",
     author: "Jordan Ellis",
     role: "CEO, Arcwave",
     avatarBg: "from-rose-400 to-pink-500",
@@ -11,7 +11,7 @@ const FEATURED_TESTIMONIALS = [
   },
   {
     quote:
-      "I was skeptical that an AI could sound like me. Then my own co-founder reposted a Flux-written post and said 'classic you.' We hit 60k followers six months later. I'm a believer.",
+      "I was skeptical that an AI could sound like me. Then my own co-founder reposted a Pulse-written post and said 'classic you.' We hit 60k followers six months later. I'm a believer.",
     author: "Nina Okafor",
     role: "VP Marketing, Ramp",
     avatarBg: "from-emerald-400 to-teal-500",
@@ -30,7 +30,7 @@ const TESTIMONIALS = [
   },
   {
     quote:
-      "The voice cloning is uncanny. My team genuinely could not tell which posts I wrote and which Flux drafted.",
+      "The voice cloning is uncanny. My team genuinely could not tell which posts I wrote and which Pulse drafted.",
     author: "Amara Diallo",
     role: "Content Lead, Webflow",
     initials: "AD",
@@ -46,7 +46,7 @@ const TESTIMONIALS = [
   },
   {
     quote:
-      "We use Flux for our design team. 6 of our leaders post consistently — for the first time ever.",
+      "We use Pulse for our design team. 6 of our leaders post consistently — for the first time ever.",
     author: "Sasha Petrov",
     role: "Product Designer",
     initials: "SP",
@@ -54,7 +54,7 @@ const TESTIMONIALS = [
   },
   {
     quote:
-      "Flux's analytics finally showed me which posts actually drive pipeline. Game changer for B2B.",
+      "Pulse's analytics finally showed me which posts actually drive pipeline. Game changer for B2B.",
     author: "Elena Rostova",
     role: "Growth Lead, Railway",
     initials: "ER",
@@ -206,7 +206,7 @@ export default function Testimonials() {
           </div>
           <p className="text-sm text-slate-300">
             <span className="font-semibold text-white">8,500+</span> creators
-            already growing with Flux.
+            already growing with Pulse.
           </p>
         </div>
       </div>

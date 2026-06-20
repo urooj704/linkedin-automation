@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Flux — AI LinkedIn Growth on Autopilot",
+  title: "Pulse — AI LinkedIn Growth on Autopilot",
   description:
-    "Flux connects to your LinkedIn, crafts viral-worthy posts in your authentic voice, and publishes them on the perfect schedule — so your audience grows while you build.",
+    "Pulse connects to your LinkedIn, crafts viral-worthy posts in your authentic voice, and publishes them on the perfect schedule — so your audience grows while you build.",
   keywords: [
     "LinkedIn automation",
     "AI content",
@@ -26,16 +26,16 @@ export const metadata: Metadata = {
     "AI ghostwriter",
     "social media automation",
   ],
-  authors: [{ name: "Flux" }],
+  authors: [{ name: "Pulse" }],
   openGraph: {
-    title: "Flux — AI LinkedIn Growth on Autopilot",
+    title: "Pulse — AI LinkedIn Growth on Autopilot",
     description:
       "Connect LinkedIn. Train your AI voice. Publish high-performing posts on autopilot.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Flux — AI LinkedIn Growth on Autopilot",
+    title: "Pulse — AI LinkedIn Growth on Autopilot",
     description:
       "Connect LinkedIn. Train your AI voice. Publish high-performing posts on autopilot.",
   },

@@ -1,6 +1,10 @@
-# Flux
+# Pulse
 
-Flux is a Next.js + InsForge app that helps creators grow their LinkedIn audience on autopilot — generate content ideas with AI, draft posts in your voice, queue them up, and let the scheduler publish each one at the optimal time.
+Pulse is a Next.js + InsForge app that helps creators grow their LinkedIn audience on autopilot — generate content ideas with AI, draft posts in your voice, queue them up, and let the scheduler publish each one at the optimal time.
+
+## Live Deployment
+- **Website**: [https://7e7enep6.insforge.site](https://7e7enep6.insforge.site)
+- **Backend Service**: Powered by InsForge Cloud
 
 ## Getting Started
 

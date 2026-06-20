@@ -64,7 +64,7 @@ export default function ConnectionsPanel({ connection, banner }: Props) {
             <div className="min-w-0">
               <h2 className="text-lg font-semibold text-white">LinkedIn</h2>
               <p className="mt-0.5 text-sm text-zinc-400">
-                Flux uses your LinkedIn connection to publish drafts on your behalf via
+                Pulse uses your LinkedIn connection to publish drafts on your behalf via
                 the official Posts API.
               </p>
             </div>

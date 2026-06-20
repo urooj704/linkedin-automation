@@ -8,7 +8,7 @@ type SignUpPageProps = {
 };
 
 export const metadata = {
-  title: "Create your Flux account",
+  title: "Create your Pulse account",
 };
 
 export default async function SignUpPage({ searchParams }: SignUpPageProps) {

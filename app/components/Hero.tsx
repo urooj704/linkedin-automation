@@ -68,7 +68,7 @@ export default function Hero() {
           </h1>
 
           <p className="scroll-fade mx-auto mt-8 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg [animation-delay:0.3s]">
-            Flux connects to your LinkedIn, learns your voice from a few posts,
+            Pulse connects to your LinkedIn, learns your voice from a few posts,
             and writes high-performing content for you — published on the perfect
             schedule. Spend zero hours on socials. Build a real audience.
           </p>
@@ -182,7 +182,7 @@ function ProductPreview() {
                 strokeLinejoin="round"
               />
             </svg>
-            app.flux.ai/studio
+            app.pulse.ai/studio
           </div>
           <div className="w-12" />
         </div>

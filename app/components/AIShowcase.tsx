@@ -12,7 +12,7 @@ export default function AIShowcase() {
               <span className="gradient-text">a high-performing post.</span>
             </>
           }
-          description="Drop in a rough idea, a transcript, or even a half-finished sentence. Flux turns it into a polished, on-brand LinkedIn post — instantly."
+          description="Drop in a rough idea, a transcript, or even a half-finished sentence. Pulse turns it into a polished, on-brand LinkedIn post — instantly."
         />
 
         <div className="mt-16 grid grid-cols-1 items-center gap-8 lg:grid-cols-2">
@@ -67,7 +67,7 @@ export default function AIShowcase() {
 
             <div className="mt-6 flex items-center justify-between border-t border-white/5 pt-5">
               <span className="text-[11px] text-slate-500">
-                Flux will analyze 5M+ posts to find the best angle
+                Pulse will analyze 5M+ posts to find the best angle
               </span>
               <button className="btn-shine inline-flex items-center gap-2 rounded-lg bg-gradient-to-br from-emerald-500 to-teal-600 px-3 py-1.5 text-[11px] font-semibold text-white shadow-md shadow-emerald-500/30">
                 ✨ Generate

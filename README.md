@@ -162,6 +162,28 @@ Configure a recurring cron schedule on the InsForge platform to hit your deploye
 *   **Schedule**: `* * * * *` (every minute)
 *   **Headers**: Add `Authorization: Bearer <your-scheduler-secret>`
 
+### Repository / InsForge Deployment Link
+
+The project's repository and deployment/source repository for InsForge is:
+
+https://github.com/urooj704/linkedin-automation.git
+
+To add this repository as a remote and push your local project:
+
+```bash
+git remote add origin https://github.com/urooj704/linkedin-automation.git
+git branch -M main
+git push -u origin main
+```
+
+If the `origin` remote already exists, update it with:
+
+```bash
+git remote set-url origin https://github.com/urooj704/linkedin-automation.git
+```
+
+You can use this repository as the source for InsForge deployments or configure your InsForge project to pull from this GitHub repository.
+
 ---
 
 ## 🛡️ License

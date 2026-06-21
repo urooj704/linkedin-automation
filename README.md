@@ -167,6 +167,10 @@ Configure a recurring cron schedule on the InsForge platform to hit your deploye
 The project's repository and deployment/source repository for InsForge is:
 
 https://github.com/urooj704/linkedin-automation.git
+ 
+Live deployment (InsForge):
+
+https://7e7enep6.insforge.site/
 
 To add this repository as a remote and push your local project:
 
